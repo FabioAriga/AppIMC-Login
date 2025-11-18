@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">AppIMC-Login</string>
+    <string name="title_activity_main">AppIMC-Login</string>
+    <string name="package_name">com.fabioariga.appimclogin</string>
+    <string name="custom_url_scheme">com.fabioariga.appimclogin</string>
+</resources>

@@ -1,0 +1,13 @@
+# Node
+node_modules/
+
+# Capacitor
+**/build/
+**/.gradle/
+**/.idea/
+**/.transforms/
+android/app/src/main/assets/public/
+
+# OS junk
+.DS_Store
+Thumbs.db
